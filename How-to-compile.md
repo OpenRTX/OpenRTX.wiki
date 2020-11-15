@@ -1,4 +1,3 @@
-# How to compile
 To build and install the firmware, first clone this repository:
 
 ```
