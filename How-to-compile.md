@@ -67,7 +67,7 @@ ninja -C build_arm openrtx_md380 -jN
 
 Where N is the number of cores that you want to allocate to the build process.
 
-You can also get error messages signalling that `stdio.h` or similar were not found: this means that the installation of the ARM GCC toolchain did not bring the newlib standard C library with itself. In this case, you have to install newlib separately, for example with
+You can also get error messages signalling that `stdio.h` or similar were not found: this means that the installation of the ARM GCC toolchain did not bring the newlib standard C library with itself. In this case, you have to install newlib separately, for example with:
 ```
 sudo apt install libnewlib-arm-none-eabi
 ```
