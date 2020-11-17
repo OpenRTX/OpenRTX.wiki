@@ -43,7 +43,7 @@ on you system, you can install one using your package manager.
 
 For example on Ubuntu you can install `arm-none-eabi-gcc`
 ```
-sudo apt install gcc-arm-none-eabi
+sudo apt install gcc-arm-none-eabi 
 ```
 
 on Fedora you need:
@@ -66,6 +66,11 @@ ninja -C build_arm openrtx_md380 -jN
 ```
 
 Where N is the number of cores that you want to allocate to the build process.
+
+You can also get error messages signalling that `stdio.h` or similar were not found: this means that the installation of the ARM GCC toolchain did not bring the newlib standard C library with itself. In this case, you have to install newlib separately, for example with
+```
+sudo apt install libnewlib-arm-none-eabi
+```
 
 ## Flashing your radio
 You can flash your radio from your Linux computer using the [radio_tool](https://github.com/v0l/radio_tool) software.
