@@ -36,7 +36,9 @@ ninja -C build_linux openrtx_linux -jN
 
 Where N is the number of cores that you want to allocate to the build process.
 
-### TYT MD-380 / TYT MD-UV380
+### DMR Radio
+Here we show how to flash OpenRTX to your DMR radio, the steps are demonstrated for the `md380` target.\
+For other radio models take a look at the [supported models](https://github.com/n1zzo/OpenRTX/wiki/Supported-models) page.
 
 To build the firmware you need to have a toolchain for the ARM ISA installed
 on you system, you can install one using your package manager.
