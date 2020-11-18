@@ -16,6 +16,7 @@ example: Tytera MD380
 * [x] Tytera MD380, target `md380`
 * [ ] Retevis RT3, target `md380`
 * [ ] Tytera MD380G, target `md380g`
+* [ ] Tytera MD390, target `md390`
 * [x] Tytera MD390G, target `md390g`
 
 ### MDUV3x0 Platform
@@ -26,7 +27,6 @@ example: Tytera MD380
 * [x] Retevis RT3s (GPS), target `mduv380g`
 * [ ] Tytera MD-UV390, target `mduv390`
 * [ ] Tytera MD-UV390G, target `mduv390g`
-
 
 ## GDx family
 example: Radioddity GD77
