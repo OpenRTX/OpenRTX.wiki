@@ -31,6 +31,6 @@ example: Tytera MD380
 ## GDx family
 example: Radioddity GD77
 ### GD77 Platform
-* [ ] Radioddity GD77, target `gd77`
-* [ ] Baofeng DM-1801, target `gd77`
+* [x] Radioddity GD77, target `gd77`
+* [x] Baofeng DM-1801, target `gd77`
 * [ ] Baofeng RD-5R, target `rd5r`
