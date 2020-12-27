@@ -1,0 +1,1 @@
+This page contains information about hardware supported by OpenRTX
