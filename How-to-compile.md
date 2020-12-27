@@ -88,6 +88,11 @@ sudo make install
 ```
 For more informations on `radio_tool` visit it's repository at https://github.com/v0l/radio_tool
 
+To use `radio_tool` from your regular non-root Linux user you need to change permissions for
+the USB device (your radio in DFU mode).
+
+To do so copy the [99-openrtx.rules](https://github.com/OpenRTX/OpenRTX/blob/master/99-openrtx.rules) file in `\etc\udev\rules.d\` and disconnect the radio if you have already connected it.
+
 If OpenRTX compiled without errors you can connect your radio via USB,
 put it in recovery mode (by powering it on with the PTT and the button
 above it pressed), and flash the firmware:
