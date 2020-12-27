@@ -115,3 +115,11 @@ user             -       rtprio          unlimited
 And then reboot your computer.
 
 Now you can execute the binary `build_linux/openrtx_linux` you compiled with the instructions above.
+
+### Compile with address sanitizer
+During development it may be helpful to turn on the address sanitizer.
+The *asan* can help you spot buffer overflow by printing extra info after crashes.
+
+Keep in mind that asan produces a slower build of OpenRTX and thus should only be used while testing.
+
+To compile with asan use
