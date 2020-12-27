@@ -122,7 +122,8 @@ The *asan* can help you spot buffer overflow by printing extra info after crashe
 
 Keep in mind that asan produces a slower build of OpenRTX and thus should only be used while testing.
 
-To compile with asan delete the current 
+To compile with asan delete the current `build_linux` directory and do
 ```
 meson setup build_linux -Dasan=true
 ```
+Then compile normally
