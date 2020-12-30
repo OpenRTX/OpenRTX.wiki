@@ -4,15 +4,11 @@ To build and install the firmware, first clone this repository:
 git clone https://github.com/n1zzo/OpenRTX
 ```
 
-The following steps depend on the selected platform:
-
-### Linux
-
-The OpenRTX linux build depends on libSDL, 
+The OpenRTX linux build depends on meson and libSDL, 
 
 on Ubuntu you can install it with:
 ```
-sudo apt install gcc pkg-config libsdl2-dev
+sudo apt install meson gcc pkg-config libsdl2-dev
 ```
 
 on Fedora you need:
@@ -20,23 +16,10 @@ on Fedora you need:
 sudo dnf install meson SDL2-devel
 ```
 
-The firmware can be compiled with:
-
-```
-meson setup build_linux
-meson compile -C build_linux openrtx_linux
-```
-
-If you are using a version of Meson older than v0.55.0, the above command will fail, compile with:
-
-```
-meson setup build_linux
-ninja -C build_linux openrtx_linux -jN
-```
-
-Where N is the number of cores that you want to allocate to the build process.
+The following steps depend on the selected platform:
 
 ### DMR Radio
+
 Here we show how to flash OpenRTX to your DMR radio, the steps are demonstrated for the `md380` target.\
 For other radio models take a look at the [supported models](https://github.com/n1zzo/OpenRTX/wiki/Supported-models) page.
 
@@ -75,6 +58,7 @@ sudo apt install libnewlib-arm-none-eabi
 ```
 
 ## Flashing your radio
+
 You can flash your radio from your Linux computer using the [radio_tool](https://github.com/v0l/radio_tool) software.
 
 First compile and install `radio_tool` using the following commands
@@ -86,7 +70,7 @@ cmake ..
 make -j4
 sudo make install
 ```
-For more informations on `radio_tool` visit it's repository at https://github.com/v0l/radio_tool
+For more information on `radio_tool` visit it's repository at https://github.com/v0l/radio_tool
 
 To use `radio_tool` from your regular non-root Linux user you need to change permissions for
 the USB device (your radio in DFU mode).
@@ -102,6 +86,24 @@ meson compile -C build_arm openrtx_md380_flash
 ```
 
 Now you can power cycle your radio and enjoy the new breath of freedom!
+
+### Compiling on Linux
+
+The firmware can be compiled with:
+
+```
+meson setup build_linux
+meson compile -C build_linux openrtx_linux
+```
+
+If you are using a version of Meson older than v0.55.0, the above command will fail, compile with:
+
+```
+meson setup build_linux
+ninja -C build_linux openrtx_linux -jN
+```
+
+Where N is the number of cores that you want to allocate to the build process.
 
 ## Running on Linux
 
