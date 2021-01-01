@@ -18,10 +18,7 @@ sudo dnf install meson SDL2-devel
 
 The following steps depend on the selected platform:
 
-### DMR Radio
-
-Here we show how to flash OpenRTX to your DMR radio, the steps are demonstrated for the `md380` target.\
-For other radio models take a look at the [supported models](https://github.com/n1zzo/OpenRTX/wiki/Supported-models) page.
+### DMR Radios
 
 To build the firmware you need to have a toolchain for the ARM ISA installed
 on you system, you can install one using your package manager.
@@ -36,18 +33,24 @@ on Fedora you need:
 sudo dnf install arm-none-eabi-gcc-cs
 ```
 
-You can then proceed in building the firmware:
+You can then proceed in building the firmware, replacing `MODEL` with your radio model:
+
+- TYT MD-380, Retevis RT3 → `md380`
+- TYT MD-390, Retevis RT8 → `md390`
+- TYT MD-UV380, Retevis RT3s → `mduv380`
+- Radioddity GD-77 → `gd77`
+- Baofeng DM1801 → `dm1801`
 
 ```
 meson setup --cross-file cross_arm.txt build_arm
-meson compile -C build_arm openrtx_md380
+meson compile -C build_arm openrtx_MODEL
 ```
 
 If you are using a version of Meson older than v0.55.0, the above command will fail, compile with:
 
 ```
 meson setup --cross-file cross_arm.txt build_arm
-ninja -C build_arm openrtx_md380 -jN
+ninja -C build_arm openrtx_MODEL -jN
 ```
 
 Where N is the number of cores that you want to allocate to the build process.
@@ -82,12 +85,27 @@ put it in recovery mode (by powering it on with the PTT and the button
 above it pressed), and flash the firmware:
 
 ```
-meson compile -C build_arm openrtx_md380_flash
+meson compile -C build_arm openrtx_MODEL_flash
 ```
 
 Now you can power cycle your radio and enjoy the new breath of freedom!
 
-### Compiling on Linux
+### Flashing on GD77 and DM1801
+
+Currently the Radioddity GD77 and DM1801 are not supported by `radio_tool`,
+thus you need to have the OpenGD77 wrapping and flashing tools in your `PATH`.
+You need to add the following paths from the OpenGD77 repo in your `PATH`:
+
+- `/OpenGD77/tools/Python/FirmwareLoader`
+- `/OpenGD77/firmware/tools`
+
+Then you can simply use the following command to compile and flash to your radio:
+
+```
+meson compile -C build_arm openrtx_MODEL_flash
+```
+
+## Compiling on Linux
 
 The firmware can be compiled with:
 
@@ -118,7 +136,7 @@ And then reboot your computer.
 
 Now you can execute the binary `build_linux/openrtx_linux` you compiled with the instructions above.
 
-### Compile with address sanitizer
+## Compile with address sanitizer
 During development it may be helpful to turn on the address sanitizer.
 The *asan* can help you spot buffer overflow by printing extra info after crashes.
 
