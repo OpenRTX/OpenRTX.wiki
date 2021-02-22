@@ -1,4 +1,4 @@
-## Supported feature matrix
+## Supported Features Matrix
 
 ### Legend
 - 🔴 Not supported
