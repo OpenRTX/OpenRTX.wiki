@@ -10,8 +10,8 @@
 | Radio model                    | Boot  | Display | Keyboard | CPS   | RTC   | Persistence | GPS   |
 | ---                            | :---: | :---:   | :---:    | :---: | :---: | :---:       | :---: |
 | Tytera MD-380 / MD-390         | 🟢    | 🟢       | 🟢       | 🟢    | 🟢     | 🟡          | 🟢     |
-| Tytera MD-UV380 / Retevis RT3s | 🟢    | 🟢       | 🟢       | 🟢    | 🟢     | 🟡          | 🟡     |
-| Radioddity GD-77 / DM-1801     | 🟢    | 🟢       | 🟢       | 🟡    | N/A    | 🟡          | N/A   |
+| Tytera MD-UV380 / Retevis RT3s | 🟢    | 🟢       | 🟢       | 🟢    | 🟢     | 🟡          | 🟢     |
+| Radioddity GD-77 / DM-1801     | 🟢    | 🟢       | 🟢       | 🟢    | N/A    | 🟡          | N/A   |
 | Tytera MD-9600                 | 🟢    | 🔴       | 🔴       | 🔴    | 🔴     | 🔴          | 🔴     |
 
 ### Modes
