@@ -19,6 +19,6 @@
 | Radio model                    | FM RX | FM TX | M17 RX | M17 TX | APRS RX | APRS TX | DMR RX | DMR TX | DMR SMS |
 | ---                            | :---: | :---: | :---:  | :---:  | :---:   | :---:   | :---:  | :---:  | :---:   |
 | Tytera MD-380 / MD-390         | 🟢    | 🟢     | 🔴     | 🟡     | 🔴      | 🔴      | 🔴     | 🔴     | 🔴      |
-| Tytera MD-UV380 / Retevis RT3s | 🟡    | 🔴     | 🔴     | 🔴     | 🔴      | 🔴      | 🔴     | 🔴     | 🔴      |
+| Tytera MD-UV380 / Retevis RT3s | 🟡    | 🟡     | 🔴     | 🔴     | 🔴      | 🔴      | 🔴     | 🔴     | 🔴      |
 | Radioddity GD-77 / DM-1801     | 🟢    | 🟡     | 🔴     | 🔴     | 🔴      | 🔴      | 🔴     | 🔴     | 🔴      |
 | Tytera MD-9600                 | 🔴    | 🔴     | 🔴     | 🔴     | 🔴      | 🔴      | 🔴     | 🔴     | 🔴      |
